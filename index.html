@@ -1,0 +1,1419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Egypt Travel</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        .carousel-item img {
+            height: 90vh;
+            object-fit: cover;
+        }
+        .carousel-caption {
+            background: rgba(0, 0, 0, 0.5);
+            padding: 20px;
+            border-radius: 10px;
+        }
+        .navbar-brand {
+            font-weight: bold;
+            color: #2350cc;
+        }
+        .search-box {
+            display: flex;
+            align-items: center;
+        }
+        .search-box input {
+            width: 200px;
+            margin-right: 5px;
+            margin-left: 700px;
+        }
+        .lo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+       .logo1 {
+             width: 30px; /* حجم الصورة */
+             height: 30px;
+             border-radius: 50%;
+             margin-left: -70px;
+        }
+
+    </style>
+</head>
+<body>
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <div class="container">
+        <div class="lo">
+            <img src="images/2.jpg" alt="Logo1" class="logo1">
+        <a class="navbar-brand" href="#">EGYPT</a>
+        <div class="collapse navbar-collapse">
+            <ul class="navbar-nav ms-3">
+                <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="tripsDropdown" role="button" data-bs-toggle="dropdown">Trips</a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">Cairo</a></li>
+                        <li><a class="dropdown-item" href="#">Alex</a></li>
+                        <li><a class="dropdown-item" href="#">Luxor</a></li>
+                        <li><a class="dropdown-item" href="#">Aswan</a></li>
+                        <li><a class="dropdown-item" href="#">Sharm El Sheikh</a></li>
+                        <li><a class="dropdown-item" href="#">El Galala</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+            </ul>
+        </div>
+        </div>
+        <div class="search-box">
+            <input type="text" class="form-control" placeholder="Search...">
+            <button class="btn btn-primary">Search</button>
+        </div>
+        <button class="btn btn-success ms-2" data-bs-toggle="modal" data-bs-target="#loginModal">Login</button>
+    </div>
+</nav>
+
+<!-- Carousel Section -->
+<div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+        <div class="carousel-item active">
+            <img src="images/2.jpg" class="d-block w-100" alt="Cairo">
+            <div class="carousel-caption">
+                <h3>CAIRO</h3>
+                <p>We had such a great time in Egypt!</p>
+                <a href="#" class="btn btn-primary">Visit Us</a>
+            </div>
+        </div>
+        <div class="carousel-item">
+            <img src="images/in-alexandria.jpg" class="d-block w-100" alt="Alexandria">
+            <div class="carousel-caption">
+                <h3>ALEXANDRIA</h3>
+                <p>Beautiful Mediterranean city!</p>
+                <a href="#" class="btn btn-primary">Visit Us</a>
+            </div>
+        </div>
+        <div class="carousel-item">
+            <img src="images/3.jpg" class="d-block w-100" alt="Alexandria">
+            <div class="carousel-caption">
+                <h3>ASWAN</h3>
+                <p>Beautiful Mediterranean city!</p>
+                <a href="#" class="btn btn-primary">Visit Us</a>
+            </div>
+        </div>
+        <div class="carousel-item">
+            <img src="images/1 (2).jpg" class="d-block w-100" alt="Luxor">
+            <div class="carousel-caption">
+                <h3>LUXOR</h3>
+                <p>Ancient temples and wonders!</p>
+                <a href="#" class="btn btn-primary">Visit Us</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Carousel Controls -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    </button>
+</div>
+
+<!-- Login Modal -->
+<div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="loginModalLabel">Login</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <form>
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Email address</label>
+                        <input type="email" class="form-control" id="email" placeholder="Enter your email">
+                    </div>
+                    <div class="mb-3">
+                        <label for="password" class="form-label">Password</label>
+                        <input type="password" class="form-control" id="password" placeholder="Enter your password">
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">Login</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Bootstrap Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<!-- Welcome Section -->
+<div class="container mt-4">
+    <div class="p-4 text-center bg-light rounded shadow">
+        <h2 class="text-primary">WELCOME</h2>
+        <p>
+            Are you planning to visit Egypt? We offer the ultimate tour in Egypt, covering Cairo, Alex. 
+            From a one-day trip to a 10-day dream vacation, we will take care of all your needs: book hotels, 24/7 Customer Service.
+        </p>
+        <a href="#" class="btn btn-info text-white">Learn more</a>
+    </div>
+</div>
+
+<!-- Section: Popular destinations in Egypt -->
+<div class="container mt-5">
+    <div class="text-center p-3 bg-info text-white rounded">
+        <h2>Popular destinations in Egypt</h2>
+    </div>
+
+    <div class="accordion mt-4" id="destinationsAccordion">
+        <!-- GIZA CITY -->
+        <div class="accordion-item">
+            <h2 class="accordion-header" id="headingGiza">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseGiza">
+                    GIZA CITY
+                </button>
+            </h2>
+            <div id="collapseGiza" class="accordion-collapse collapse" data-bs-parent="#destinationsAccordion">
+                <div class="accordion-body">
+                    Explore the wonders of the Pyramids and Sphinx in Giza!
+                </div>
+            </div>
+        </div>
+
+        <!-- LUXOR CITY -->
+        <div class="accordion-item">
+            <h2 class="accordion-header" id="headingLuxor">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseLuxor">
+                    LUXOR CITY
+                </button>
+            </h2>
+            <div id="collapseLuxor" class="accordion-collapse collapse" data-bs-parent="#destinationsAccordion">
+                <div class="accordion-body">
+                    Discover the Valley of the Kings and Karnak Temple in Luxor!
+                </div>
+            </div>
+        </div>
+
+        <!-- SINAI PENINSULA -->
+        <div class="accordion-item">
+            <h2 class="accordion-header" id="headingSinai">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSinai">
+                    SINAI PENINSULA
+                </button>
+            </h2>
+            <div id="collapseSinai" class="accordion-collapse collapse" data-bs-parent="#destinationsAccordion">
+                <div class="accordion-body">
+                    Enjoy the stunning beaches and mountains of Sinai!
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Bootstrap Script (Include if not already added) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Section: Translate From Arabic To English -->
+<div class="container mt-5">
+    <div class="text-center p-3 bg-info text-white rounded">
+        <h2>Translate From Arabic To English</h2>
+    </div>
+    <div class="p-4 bg-light rounded shadow mt-3">
+        <p><strong>Write and Translate</strong> Press Here</p>
+        <button class="btn btn-primary mb-2" onclick="translateText('english')">Translate</button>
+        <button class="btn btn-secondary mb-2" onclick="copyText('englishText')">Copy</button>
+        <textarea id="englishText" class="form-control mt-2" rows="3" placeholder="translate..."></textarea>
+    </div>
+</div>
+
+<!-- Section: Translate From Arabic To French -->
+<div class="container mt-5">
+    <div class="text-center p-3 bg-info text-white rounded">
+        <h2>Translate From Arabic To French</h2>
+    </div>
+    <div class="p-4 bg-light rounded shadow mt-3">
+        <p><strong>Write and Translate</strong> Press Here</p>
+        <button class="btn btn-primary mb-2" onclick="translateText('french')">Translate</button>
+        <button class="btn btn-secondary mb-2" onclick="copyText('frenchText')">Copy</button>
+        <textarea id="frenchText" class="form-control mt-2" rows="3" placeholder="translate..."></textarea>
+    </div>
+</div>
+
+<!-- JavaScript for Translation & Copy -->
+<script>
+    function translateText(language) {
+        let textArea = document.getElementById(language + "Text");
+        if (language === "english") {
+            textArea.value = "Translation in English...";
+        } else if (language === "french") {
+            textArea.value = "Traduction en français...";
+        }
+    }
+
+    function copyText(textAreaId) {
+        let textArea = document.getElementById(textAreaId);
+        textArea.select();
+        document.execCommand("copy");
+        alert("Copied to clipboard!");
+    }
+</script>
+<!-- Section: Translate From Arabic To German -->
+<div class="container mt-5">
+    <div class="text-center p-3 bg-info text-white rounded">
+        <h2>Translate From Arabic To German</h2>
+    </div>
+    <div class="p-4 bg-light rounded shadow mt-3">
+        <p><strong>Write and Translate</strong> Press Here</p>
+        <button class="btn btn-primary mb-2" onclick="translateText('german')">Translate</button>
+        <button class="btn btn-secondary mb-2" onclick="copyText('germanText')">Copy</button>
+        <textarea id="germanText" class="form-control mt-2" rows="3" placeholder="translate..."></textarea>
+    </div>
+</div>
+
+<!-- تعديل JavaScript لإضافة الترجمة بالألمانية -->
+<script>
+    function translateText(language) {
+        let textArea = document.getElementById(language + "Text");
+        if (language === "english") {
+            textArea.value = "Translation in English...";
+        } else if (language === "french") {
+            textArea.value = "Traduction en français...";
+        } else if (language === "german") {
+            textArea.value = "Übersetzung ins Deutsche...";
+        }
+    }
+
+    function copyText(textAreaId) {
+        let textArea = document.getElementById(textAreaId);
+        textArea.select();
+        document.execCommand("copy");
+        alert("Copied to clipboard!");
+    }
+</script>
+<style>
+.section-background {
+  background: url('images/1 (2).jpg') no-repeat center center fixed;
+  background-size: cover;
+  height: 400px; /* ارتفاع مناسب عشان الصورة تظهر */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+    /* تنسيق عنوان القسم */
+    .section-title {
+      background-color: #73a0b8;
+      color: #ffffff;
+      text-align: center;
+      padding: 15px;
+      font-size: 24px;
+      font-weight: bold;
+      text-transform: uppercase;
+      box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    }
+    /* حاوية مربعات الوجهات */
+    .destination-container {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 50px 10px;
+    }
+    /* مربع الوجهة */
+    .card {
+      width: 300px;
+      height: 400px;
+      position: relative;
+      overflow: hidden;
+      border-radius: 10px;
+      box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.3);
+    }
+    .card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    /* إنشاء عنصرين افتراضيين للتراكب */
+    .card::before,
+    .card::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(135, 216, 239, 0.6); /* تراكب أزرق شفاف */
+      transition: transform 0.5s ease;
+      z-index: 2;
+    }
+    /* العنصر ::before يبدأ من الزاوية الشمال فوق */
+    .card::before {
+      transform: translate(-100%, -100%);
+    }
+    /* العنصر ::after يبدأ من الزاوية اليمين تحت */
+    .card::after {
+      transform: translate(100%, 100%);
+    }
+    /* عند hover، كلا العنصرين يتحركان ليغطيا المربع بالكامل */
+    .card:hover::before,
+    .card:hover::after {
+      transform: translate(0, 0);
+    }
+    .card-content {
+            padding: 10px;
+        }
+
+        .card h3 {
+            margin: 10px 0;
+            font-size: 18px;
+            color: #007BFF;
+        }
+
+        .card p {
+            font-size: 14px;
+            color: #555;
+            margin-bottom: 10px;
+        }
+
+        .card button {
+            background: #007BFF;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .card button:hover {
+            background: #0056b3;
+        }
+        .container1 {
+            display: grid;
+            grid-template-columns: repeat(3 , 1fr);
+            grid-template-rows: auto auto;
+             gap: 20px;
+             margin: 50px auto;
+             max-width: 80%;
+        }
+
+        .card {
+            position: relative;
+            width: 300px;
+            height: 350px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+            overflow: hidden;
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        .card img {
+            width: 100%;
+            height: 60%;
+            object-fit: cover;
+            transition: transform 0.5s ease-in-out;
+        }
+         /* العنصر ::before يبدأ من الزاوية الشمال فوق */
+    .card::before {
+      transform: translate(-100%, -100%);
+    }
+    /* العنصر ::after يبدأ من الزاوية اليمين تحت */
+    .card::after {
+      transform: translate(100%, 100%);
+    }
+    /* عند hover، كلا العنصرين يتحركان ليغطيا المربع بالكامل */
+    .card:hover::before,
+    .card:hover::after {
+      transform: translate(0, 0);
+    }
+  </style>
+</head>
+<body>
+    <div class="section-background">
+        
+      </div>
+  <div class="section-title">Popular Destinations in Egypt</div>
+  <div class="destination-container">
+    </div>
+    </div>
+    <div class="container1">
+        <div class="card">
+            <img src="images/2.jpg" alt="Cairo">
+            <div class="card-content">
+                <h3>CAIRO</h3>
+                <p>Capital of Egypt</p>
+                <button>Know More</button>
+            </div>
+        </div>
+        <div class="card">
+            <img src="images/1 (2).jpg" alt="Giza Pyramids" />
+            <div class="card-content">
+              <h3>SHARM EL SHEIKH</h3>
+              <p>The Red Sea Paradise</p>
+              <button>Know More</button>
+            </div>
+        </div>
+        <div class="card">
+            <img src="images/in-alexandria.jpg" alt="Alexandria">
+            <div class="card-content">
+                <h3>ALEXANDRIA</h3>
+                <p>The bride of the Mediterranean</p>
+                <button>Know More</button>
+            </div>
+        </div>
+        <div class="card">
+            <img src="images/in-alexandria.jpg" alt="Alexandria">
+            <div class="card-content">
+                <h3>ALEXANDRIA</h3>
+                <p>The bride of the Mediterranean</p>
+                <button>Know More</button>
+            </div>
+        </div>
+        <div class="card">
+            <img src="images/1 (2).jpg" alt="Alexandria">
+            <div class="card-content">
+                <h3>ALEXANDRIA</h3>
+                <p>The bride of the Mediterranean</p>
+                <button>Know More</button>
+            </div>
+        </div>
+        <div class="card">
+            <img src="images/3.jpg" alt="Alexandria">
+            <div class="card-content">
+                <h3>ALEXANDRIA</h3>
+                <p>The bride of the Mediterranean</p>
+                <button>Know More</button>
+            </div>
+        </div>
+        <style>
+            .social-icons {
+                position: fixed;
+                top: 50%;
+                right: 10px;
+                transform: translateY(-50%);
+            }
+            .social-icons a {
+                display: block;
+                margin: 10px 0;
+                background: white;
+                padding: 10px;
+                border-radius: 50%;
+                box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+                transition: transform 0.3s ease-in-out;
+            }
+            .social-icons a:hover {
+                transform: scale(1.2);
+            }
+        </style>
+    </head>
+    <body>
+    <!-- Social Icons -->
+    <div class="social-icons">
+        <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" width="30"></a>
+        <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" width="30"></a>
+        <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" width="30"></a>
+        <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733558.png" width="30"></a>
+        <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733559.png" width="30"></a>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    </body>
+    </div>
+</body>
+</body>
+
+
+    <style>
+  .section-background1 {
+  background: url('images/in-alexandria.jpg') no-repeat center center fixed;
+  background-size: cover;
+  height: 400px; /* ارتفاع مناسب عشان الصورة تظهر */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+    /* تنسيق عنوان القسم */
+    .section-title1 {
+      background-color: #5ba4cf;
+      color: #ffffff;
+      text-align: center;
+      padding: 15px;
+      font-size: 24px;
+      font-weight: bold;
+      text-transform: uppercase;
+      box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    }
+    /* حاوية مربعات الوجهات */
+    .destination-container1 {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 50px 10px;
+    }
+    /* مربع الوجهة */
+    .cardg {
+      width: 300px;
+      height: 400px;
+      position: relative;
+      overflow: hidden;
+      border-radius: 10px;
+      box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.3);
+    }
+    .cardg img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    /* إنشاء عنصرين افتراضيين للتراكب */
+    .cardg::before,
+    .cardg::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(135, 216, 239, 0.5); /* تراكب أزرق شفاف */
+      transition: transform 0.5s ease;
+      z-index: 2;
+    }
+    /* العنصر ::before يبدأ من الزاوية الشمال فوق */
+    .cardg::before {
+      transform: translate(-100%, -100%);
+    }
+    /* العنصر ::after يبدأ من الزاوية اليمين تحت */
+    .cardg::after {
+      transform: translate(100%, 100%);
+    }
+    /* عند hover، كلا العنصرين يتحركان ليغطيا المربع بالكامل */
+    .cardg:hover::before,
+    .cardg:hover::after {
+      transform: translate(0, 0);
+    }
+    .card-contentg {
+            padding: 10px;
+        }
+
+        .cardgh3 {
+            margin: 10px 0;
+            font-size: 18px;
+            color: #007BFF;
+        }
+
+        .cardg p {
+            font-size: 14px;
+            color: #555;
+            margin-bottom: 10px;
+        }
+
+        .cardg button {
+            background: #007BFF;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .cardg button:hover {
+            background: #0056b3;
+        }
+        .container11 {
+            display: grid;
+            grid-template-columns: repeat(3 , 1fr);
+            grid-template-rows: auto auto;
+             gap: 20px;
+             margin: 50px auto;
+             max-width: 80%;
+        }
+
+        .cardg {
+            position: relative;
+            width: 300px;
+            height: 350px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+            overflow: hidden;
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .cardg:hover {
+            transform: scale(1.05);
+        }
+
+        .cardg img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease-in-out;
+        }
+         /* العنصر ::before يبدأ من الزاوية الشمال فوق */
+    .cardg::before {
+      transform: translate(-100%, -100%);
+    }
+    /* العنصر ::after يبدأ من الزاوية اليمين تحت */
+    .cardg::after {
+      transform: translate(100%, 100%);
+    }
+    /* عند hover، كلا العنصرين يتحركان ليغطيا المربع بالكامل */
+    .cardg:hover::before,
+    .cardg:hover::after {
+      transform: translate(0, 0);
+    }
+          </style>
+        </head>
+        <body>
+            <div class="section-background1">
+                
+              </div>
+          <div class="section-title1">THANKS FOR</div>
+
+
+       
+          <style>
+          
+            .card {
+                border-radius: 10px;
+               /* overflow: hidden;*/
+                color: white;
+            }
+            .card img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+            }
+            .profile {
+                position: absolute;
+                bottom: 40px;
+                left: 15px;
+                display: flex;
+                align-items: center;
+                gap: 10px;
+                opacity: 0.8;
+            }
+            .profile img {
+                width: 60px;
+                height: 80px;
+                border-radius: 50%;
+                border: 2px solid white;
+                
+            }
+            .card-title{
+                margin-top: -320px;
+                color: #000000;
+               
+            }
+            .mb-0{
+                margin-top: 140px;
+                margin-left: -50px;
+                font-size: 20px;
+            }
+            .vv{
+                color: #ffffff;
+            }
+            .kk{
+                margin-left: -50px;
+            }
+          
+        </style>
+    </head>
+    <body>
+    
+    <div class="container mt-5">
+        <div class="row justify-content-center">
+            <div class="col-md-4">
+                <div class="card position-relative">
+                    <img src="images/in-alexandria.jpg" alt="Person 1">
+                    <div class="card-body">
+                        <h5 class="card-title">All thanks and appreciation</h5>
+                        <p class="vv">October 15,2020</p>
+                        <div class="profile">
+                            <img src="images/2.jpg" alt="Profile 1">
+                            <div>
+                                <p class="mb-0">CAIRO</p>
+                                <small class="kk">Director of UI/UX</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card position-relative">
+                    <img src="images/3.jpg" alt="Person 2">
+                    <div class="card-body">
+                        <h5 class="card-title">All thanks and appreciation</h5>
+                        <p class="vv">October 15, 2020</p>
+                        <div class="profile">
+                            <img src="images/2.jpg" alt="Profile 2">
+                            <div>
+                                <p class="mb-0">CAIRO</p>
+                                <small class="kk">Director of UI/UX</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card position-relative">
+                    <img src="images/in-alexandria.jpg" alt="Person 3">
+                    <div class="card-body">
+                        <h5 class="card-title">All thanks and appreciation</h5>
+                        <p class="vv">October 15, 2020</p>
+                        <div class="profile">
+                            <img src="images/1 (2).jpg" alt="Profile 3">
+                            <div>
+                                <p class="mb-0">ASWAN</p>
+                                <small class="kk">Director of UI/UX</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    
+    <style>
+        body {
+            background-color: #f8f9fa;
+            text-align: center;
+        }
+        .news-title {
+            font-size: 24px;
+            font-weight: bold;
+            color: #7d5bbe;
+            margin-bottom: 10px;
+            margin-top: 45px;
+        }
+        .news-container {
+            max-width: 900px;
+            margin: auto;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+        .news-content {
+            display: flex;
+            flex-wrap: wrap;
+            padding: 20px;
+        }
+        .news-text {
+            flex: 1;
+            min-width: 300px;
+            text-align: left;
+        }
+        .news-text h2 {
+            font-size: 24px;
+        }
+        .news-text p {
+            color: #666;
+        }
+        .news-date {
+            font-size: 14px;
+            font-weight: bold;
+            display: inline-block;
+            position: relative;
+        }
+        .news-date::after {
+            content: "";
+            display: block;
+            width: 100%;
+            height: 2px;
+            background-color: #ccc;
+            margin-top: 5px;
+        }
+        .news-image {
+            width: 300px;
+            height: auto;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        .news-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .badge-container {
+            display: flex;
+            gap: 10px;
+            margin-top: 30px; /* نزول العناصر بمقدار 15px إضافية */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="news-title">EGYPT NEWS</div>
+    
+    <div class="news-container">
+        <div class="news-content">
+            <div class="news-text">
+                <h2>Podcast Title</h2>
+                <p class="news-date">📅 Mon, May 25th 2020</p>
+                <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Eligendi, fugiat asperiores inventore beatae accusamus.</p>
+                <div class="badge-container">
+                    <span class="badge bg-dark">🎙️ Podcast</span>
+                    <span class="badge bg-secondary">⏱️ 55 mins</span>
+                    <button class="btn btn-primary btn-sm">▶️ Play Episode</button>
+                </div>
+            </div>
+            <div class="news-image">
+                <img src="images/3.jpg" alt="News Image">
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+    <style>
+        body {
+            background-color: #f8f9fa;
+            text-align: center;
+        }
+        .news-container {
+            max-width: 900px;
+            margin: 50px auto;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+        }
+        .news-content {
+            display: flex;
+            flex-wrap: wrap;
+            padding: 20px;
+            align-items: center;
+            width: 100%;
+        }
+        .news-text {
+            flex: 1;
+            min-width: 300px;
+            text-align: left;
+        }
+        .news-text h2 {
+            font-size: 24px;
+            color: black;
+        }
+        .news-text p {
+            color: black;
+        }
+        .news-date {
+            font-size: 14px;
+            font-weight: bold;
+            display: inline-block;
+            position: relative;
+            color: black;
+        }
+        .news-date::after {
+            content: "";
+            display: block;
+            width: 100%;
+            height: 2px;
+            background-color: black;
+            margin-top: 5px;
+        }
+        .news-image {
+            width: 300px;
+            height: 100%;
+            border-radius: 10px 0 0 10px;
+            overflow: hidden;
+            flex-shrink: 0;
+        }
+        .news-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .badge-container {
+            display: flex;
+            gap: 10px;
+            margin-top: 15px;
+        }
+        .badge {
+            background: black;
+            padding: 8px 12px;
+            border-radius: 20px;
+            font-size: 14px;
+            color: white;
+        }
+        .play-button {
+            background: black;
+            color: white;
+            border: none;
+            padding: 8px 12px;
+            border-radius: 20px;
+            font-size: 14px;
+            cursor: pointer;
+        }
+        .play-button:hover {
+            background: #333;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="news-container">
+        <div class="news-image">
+            <img src="images/1 (2).jpg" alt="News Image">
+        </div>
+        <div class="news-content">
+            <div class="news-text">
+                <h2>Podcast Title</h2>
+                <p class="news-date">📅 Mon, May 25th 2020</p>
+                <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Eligendi, fugiat asperiores inventore beatae accusamus.</p>
+                <div class="badge-container">
+                    <span class="badge">🎙️ Podcast</span>
+                    <span class="badge">⏱️ 55 mins</span>
+                    <button class="play-button">▶️ Play Episode</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <style>
+        body {
+            background-color: #f8f9fa;
+            text-align: center;
+        }
+        .container-box {
+            max-width: 900px;
+            margin: auto;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            display: flex;
+            flex-direction: row-reverse; /* الصورة على اليمين */
+            align-items: center;
+        }
+        .content-wrapper {
+            display: flex;
+            flex-wrap: wrap;
+            padding: 20px;
+            flex: 1;
+        }
+        .text-section {
+            flex: 1;
+            min-width: 300px;
+            text-align: left;
+        }
+        .text-section h2 {
+            font-size: 24px;
+            color: black;
+        }
+        .text-section p {
+            color: black;
+        }
+        .date-box {
+            font-size: 14px;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            position: relative;
+            padding-bottom: 5px;
+        }
+        .date-box::after {
+            content: "";
+            display: block;
+            width: 30%;
+            height: 2px;
+            background-color: green;
+            margin-top: 3px;
+            position: absolute;
+            bottom: -3px;
+            left: 0;
+        }
+        .image-box {
+            width: 300px;
+            height: 100%;
+            border-radius: 0 10px 10px 0;
+            overflow: hidden;
+            flex-shrink: 0;
+        }
+        .image-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .badge-wrapper {
+            display: flex;
+            gap: 10px;
+            margin-top: 30px; /* نزول العناصر بمقدار 15px إضافية */
+        }
+        .badge-style {
+            background: #d3d3d3;
+            padding: 8px 12px;
+            border-radius: 20px;
+            font-size: 14px;
+            color: black;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        .play-btn {
+            background: #d3d3d3;
+            color: black;
+            border: none;
+            padding: 8px 12px;
+            border-radius: 20px;
+            font-size: 14px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        .play-btn:hover {
+            background: #bfbfbf;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container-box">
+        <!-- الصورة على اليمين -->
+        <div class="image-box">
+            <img src="images/2.jpg" alt="News Image">
+        </div>
+
+        <!-- النص والمحتوى على اليسار -->
+        <div class="content-wrapper">
+            <div class="text-section">
+                <h2>Podcast Title</h2>
+                
+                <!-- التاريخ مع أيقونة التقويم -->
+                <p class="date-box">📅 Mon, May 25th 2020</p>
+
+                <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Eligendi, fugiat asperiores inventore beatae accusamus.</p>
+
+                <div class="badge-wrapper">
+                    <span class="badge-style">🎙️ Podcast</span>
+                    <span class="badge-style">⏱️ 55 mins</span>
+                    <button class="play-btn">▶️ Play Episode</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+    <style>
+        body {
+            background-color: #f8f9fa;
+            text-align: center;
+        }
+        .news-container {
+            max-width: 900px;
+            margin: 50px auto;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+        }
+        .news-content {
+            display: flex;
+            flex-wrap: wrap;
+            padding: 20px;
+            align-items: center;
+            width: 100%;
+        }
+        .news-text {
+            flex: 1;
+            min-width: 300px;
+            text-align: left;
+        }
+        .news-text h2 {
+            font-size: 24px;
+            color: black;
+        }
+        .news-text p {
+            color: black;
+        }
+        .news-date {
+            font-size: 14px;
+            font-weight: bold;
+            display: inline-block;
+            position: relative;
+            color: black;
+        }
+        .news-date::after {
+            content: "";
+            display: block;
+            width: 100%;
+            height: 2px;
+            background-color: black;
+            margin-top: 5px;
+        }
+        .news-image {
+            width: 300px;
+            height: 100%;
+            border-radius: 10px 0 0 10px;
+            overflow: hidden;
+            flex-shrink: 0;
+        }
+        .news-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .badge-container {
+            display: flex;
+            gap: 10px;
+            margin-top: 15px;
+        }
+        .badge {
+            background: black;
+            padding: 8px 12px;
+            border-radius: 20px;
+            font-size: 14px;
+            color: white;
+        }
+        .play-button {
+            background: black;
+            color: white;
+            border: none;
+            padding: 8px 12px;
+            border-radius: 20px;
+            font-size: 14px;
+            cursor: pointer;
+        }
+        .play-button:hover {
+            background: #333;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="news-container">
+        <div class="news-image">
+            <img src="images/in-alexandria.jpg" alt="News Image">
+        </div>
+        <div class="news-content">
+            <div class="news-text">
+                <h2>Podcast Title</h2>
+                <p class="news-date">📅 Mon, May 25th 2020</p>
+                <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Eligendi, fugiat asperiores inventore beatae accusamus.</p>
+                <div class="badge-container">
+                    <span class="badge">🎙️ Podcast</span>
+                    <span class="badge">⏱️ 55 mins</span>
+                    <button class="play-button">▶️ Play Episode</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <style>
+        body {
+            background-color: #f8f9fa;
+            text-align: center;
+        }
+        .join-title {
+            font-size: 24px;
+            font-weight: bold;
+            color: #7d5bbe;
+            margin-bottom: 20px;
+            margin-top: 30px;
+        }
+        .container-wrapper {
+            display: flex;
+            justify-content: center;
+            margin-top: 30px;
+            gap: 20px;
+        }
+        .box {
+            background: none; /* إزالة الخلفية */
+            border-radius: 10px;
+            box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.5); /* جعل الظل أسود */
+            padding: 20px;
+            width: 180px;
+            text-align: center;
+        }
+        .icon-img {
+            width: 60px;
+            height: 60px;
+            margin: 10px 0;
+            border-radius: 10px;
+        }
+        .box h5 {
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: black; /* جعل النص أسود */
+        }
+        .box a {
+            text-decoration: none;
+            color: #007bff;
+            font-size: 14px;
+            display: block;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2 class="join-title">JOIN US</h2>
+
+    <div class="container-wrapper">
+        <div class="box">
+            <h5>Subscribe Now</h5>
+            <img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" class="icon-img" alt="Twitter">
+            <a href="#">Go to link</a>
+        </div>
+        <div class="box">
+            <h5>Follow</h5>
+            <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" class="icon-img" alt="WhatsApp">
+            <a href="#">Go to link</a>
+        </div>
+        <div class="box">
+            <h5>Like the page</h5>
+            <img src="https://cdn-icons-png.flaticon.com/512/145/145807.png" class="icon-img" alt="LinkedIn">
+            <a href="#">Go to link</a>
+        </div>
+        <div class="box">
+            <h5>Watch videos</h5>
+            <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" class="icon-img" alt="Instagram">
+            <a href="#">Go to link</a>
+        </div>
+    </div>
+
+
+    
+    
+    <style>
+        body {
+            background-color: #f8f9fa;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            color: black;
+        }
+        .footer-container {
+            background-color:#75afd0 ; /* خلفية بيچ */
+            padding: 20px;
+            margin-top: 30px;
+            border-radius: 10px;
+        }
+        .footer {
+            display: flex;
+            justify-content: space-around;
+            padding: 20px 0;
+            border-bottom: 2px solid black;
+        }
+        .footer-section {
+            width: 30%;
+            position: relative;
+            text-align: left; /* يخلي النص والصورة في نفس السطر */
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+        }
+        .footer-header {
+            display: flex;
+            align-items: center;
+            gap: 10px; /* مسافة بين الصورة والنص */
+            margin-bottom: 10px;
+        }
+        .footer-header img {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%; /* يجعل الصورة دائرية */
+        }
+        .footer-header h3 {
+            margin: 0;
+            font-size: 18px;
+        }
+        .footer-section .line {
+            width: 100%;
+            height: 2px;
+            background-color: black;
+            margin: 10px 0;
+        }
+        .footer-section p {
+            margin: 5px 0;
+        }
+        .copyright {
+            color: #d62dd6;
+            font-weight: bold;
+            padding-top: 10px;
+            border-top: 2px solid black;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="footer-container">
+        <div class="footer">
+            <div class="footer-section">
+                <div class="footer-header">
+                    <img src="images/2.jpg" alt="Good Company">
+                    <h3>Good Company</h3>
+                </div>
+                <div class="line"></div>
+                <p>Tel : 000-000-000</p>
+                <p>Address : EGYPT</p>
+                <p>Fax : 000-000-000</p>
+                <div class="line"></div>
+            </div>
+            <div class="footer-section">
+                <div class="footer-header">
+                    <img src="images/2.jpg" alt="Important links">
+                    <h3>Important links</h3>
+                </div>
+                <div class="line"></div>
+                <p>Visit Us</p>
+                <p>Take a look</p>
+                <p>Your health is more important</p>
+                <div class="line"></div>
+            </div>
+            <div class="footer-section">
+                <div class="footer-header">
+                    <img src="images/2.jpg" alt="Vision">
+                    <h3>Vision</h3>
+                </div>
+                <div class="line"></div>
+                <p>Services for all</p>
+                <p>Provide best services</p>
+                <p>You will be better than before</p>
+                <div class="line"></div>
+            </div>
+        </div>
+
+        <p class="copyright">COPYRIGHT © 2020 SHIMAA HISSIEN EL SAID. GOOD COMPANY ALL RIGHTS</p>
+    </div>
+ 
+
+   
+</body>
+</html>
+
+
+
+
+   
